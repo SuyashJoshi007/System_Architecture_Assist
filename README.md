@@ -16,6 +16,10 @@ npm run dev
 
 Open `http://127.0.0.1:5173`. See [frontend instructions](web/README.md) for supported interactions and current limitations.
 
+## Django setup
+
+A minimal Django project skeleton is in [backend](backend/README.md). It currently provides project configuration and a health endpoint; product models and APIs have not been implemented.
+
 ## Design documents
 
 - [Requirements](docs/requirements.md)
